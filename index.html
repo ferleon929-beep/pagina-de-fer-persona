@@ -190,4 +190,189 @@
         <!-- BLOQUE CLARO: ESPACIO MULTIMEDIA -->
         <section class="franja-clara" id="espacio-multimedia">
             <div class="contenedor-editorial">
-                <div class="cabecera-
+                <div class="cabecera-centrada-editorial">
+                    <span class="kicker-editorial">SONIDO, VIDEO Y PROCESO</span>
+                    <h2 class="titulo-centrado">MI ESPACIO MULTIMEDIA</h2>
+                </div>
+
+                <div class="grid-tres-editorial">
+                    <article class="caja-editorial">
+                        <span class="numero-editorial">AUDIO</span>
+                        <h3>Atmósfera creativa · Estudio</h3>
+                        <p>Paisaje sonoro suave pensado para acompañar el proceso de ilustración y diseño.</p>
+                        <audio controls class="reproductor-audio" id="audio-estudio">
+                            <source src="audio/samuelfjohanns-uplifting-pad-texture-113842.mp3" type="audio/mpeg">
+                            Tu navegador no soporta el elemento de audio.
+                        </audio>
+                        <p class="estado-media" id="estado-audio">Listo para reproducir</p>
+                    </article>
+
+                    <article class="caja-editorial">
+                        <span class="numero-editorial">MOTION</span>
+                        <h3>Exploración en movimiento</h3>
+                        <p>Fragmento audiovisual con ritmo tipográfico, transiciones y narrativa visual.</p>
+                        <div class="marco-video-editorial">
+                            <video controls preload="metadata" id="video-muestra">
+                                <source src="audio/moda.mp4" type="video/mp4">
+                                Tu navegador no soporta el elemento de video.
+                            </video>
+                        </div>
+                    </article>
+
+                    <article class="caja-editorial">
+                        <span class="numero-editorial">PROCESO</span>
+                        <h3>Del boceto al color</h3>
+                        <p>Cada proyecto parte de la exploración manual, pruebas tipográficas y armonía cromática.</p>
+                        <ul class="lista-proceso-editorial">
+                            <li><strong>01. Bocetaje:</strong> Composición y estructura base.</li>
+                            <li><strong>02. Atmósfera:</strong> Selección de paleta y texturas.</li>
+                            <li><strong>03. Ritmo:</strong> Integración visual y sonora.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE OSCURO: LABORATORIO GENERATIVO -->
+        <section class="franja-oscura" id="laboratorio-generativo">
+            <div class="contenedor-editorial">
+                <div class="cabecera-centrada-editorial clara-texto">
+                    <span class="kicker-editorial rosa-claro">CANVAS INTERACTIVO</span>
+                    <h2 class="titulo-oscuro centro">LABORATORIO GENERATIVO</h2>
+                    <p class="frase-centro">
+                        <em>Michi Geométrico · ZENKO STUDIO</em> — Composición generativa con círculos, líneas y paletas en movimiento.
+                    </p>
+                </div>
+
+                <div class="contenedor-generativo">
+                    <div class="marco-canvas">
+                        <canvas id="canvas-arte" width="720" height="440"></canvas>
+                    </div>
+
+                    <aside class="panel-controles-editorial">
+                        <h3>Panel creativo</h3>
+                        <p class="instruccion-generador">
+                            Cambia de paleta, pulsa <strong>Generar composición</strong> o <strong>Guardar PNG</strong>.
+                        </p>
+
+                        <div class="grupo-botones">
+                            <button type="button" class="btn-control activo-paleta" id="btn-paleta-1">Paleta 1</button>
+                            <button type="button" class="btn-control" id="btn-paleta-2">Paleta 2</button>
+                        </div>
+
+                        <button type="button" class="btn-accion-principal" id="btn-generar">Generar composición</button>
+                        <button type="button" class="btn-accion-secundaria" id="btn-guardar-png">Guardar PNG</button>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE ROSA EMPOLVADO: FORMULARIO DE CONTACTO -->
+        <section class="franja-rosa" id="contacto">
+            <div class="contenedor-editorial estrecho">
+                <div class="cabecera-centrada-editorial">
+                    <span class="kicker-editorial">COLABORACIONES</span>
+                    <h2 class="titulo-centrado">TRABAJEMOS JUNTOS</h2>
+                    <p class="frase-centro oscuro-texto">Déjame los detalles de tu idea o consulta creativa.</p>
+                </div>
+
+                <form class="formulario-editorial" id="form-contacto" action="#" method="post">
+                    <div class="fila-dos">
+                        <div class="campo">
+                            <label for="nombre">NOMBRE</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="correo">CORREO</label>
+                            <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="proyecto">PROYECTO</label>
+                        <select id="proyecto" name="proyecto">
+                            <option value="">Seleccionar</option>
+                            <option value="diseno-grafico">Diseño gráfico</option>
+                            <option value="ilustracion">Ilustración</option>
+                            <option value="animacion">Animación / Multimedia</option>
+                            <option value="diseno-web">Diseño web</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <span class="etiqueta-grupo">MODALIDAD</span>
+                        <div class="opciones-radio">
+                            <label class="opcion-radio">
+                                <input type="radio" name="modalidad" value="remota">
+                                <span>Remota</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="modalidad" value="presencial">
+                                <span>Presencial</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="modalidad" value="cualquiera">
+                                <span>Cualquiera</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">MENSAJE</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame tu idea..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar-editorial">
+                        <span>ENVIAR MENSAJE</span>
+                        <span aria-hidden="true">↗</span>
+                    </button>
+
+                    <p class="mensaje-confirmacion" id="mensaje-confirmacion" aria-live="polite"></p>
+                    <p class="nota-demo">Formulario demostrativo. No envía ni almacena datos. Utiliza información ficticia.</p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA EDITORIAL -->
+    <footer class="footer-editorial" id="pie-contacto">
+        <div class="contenedor-editorial centrado-pie">
+            <p class="marca-pie">FERNANDA LEÓN · ZENKO STUDIO</p>
+            <p class="texto-pie">Escríbeme directo a mi WhatsApp o sígueme en mis redes sociales.</p>
+
+            <div class="redes-sociales">
+                <a href="https://wa.me/593998855258" target="_blank" rel="noopener noreferrer" class="caja-red caja-whatsapp">
+                    <img src="imágenes fer/WhatsApp.png" alt="WhatsApp" class="icono-red-img">
+                    <span>0998855258</span>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="caja-red">
+                    <img src="imágenes fer/insta.png" alt="Instagram" class="icono-red-img">
+                    <span>fer.leon_06</span>
+                </a>
+
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="caja-red">
+                    <img src="imágenes fer/tiktok.png" alt="TikTok" class="icono-red-img">
+                    <span>ferleon</span>
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="caja-red">
+                    <img src="imágenes fer/facebook.png" alt="Facebook" class="icono-red-img">
+                    <span>Fernandaleon</span>
+                </a>
+
+                <a href="mailto:ferleon929@gmail.com" class="caja-red">
+                    <img src="imágenes fer/gmail.png" alt="Correo electrónico" class="icono-red-img">
+                    <span>ferleon929@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="fernanda.js"></script>
+
+</body>
+
+</html>
